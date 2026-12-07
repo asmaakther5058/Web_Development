@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eeeeee;
+  color: #111111;
+}
+
+/* Page Layout */
+
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 54px 16px 30px;
+}
+
+/* Login Card */
+
+.login-card {
+  width: 100%;
+  max-width: 437px;
+  min-height: 670px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 25px;
+}
+
+/* University Header */
+
+.university-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 34px;
+}
+
+.logo-container {
+  width: 122px;
+  min-width: 122px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.university-logo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.university-info {
+  border-left: 6px solid #eeeeee;
+  padding-left: 12px;
+}
+
+.university-info h1 {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #333333;
+}
+
+.university-info p {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #777777;
+  white-space: nowrap;
+}
+
+/* Login Instruction */
+
+.login-instruction {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+/* Form Fields */
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group input {
+  width: 100%;
+  height: 44px;
+  border: 2px solid #d5e7e9;
+  background: #ffffff;
+  padding: 10px 13px;
+  font-size: 16px;
+  outline: none;
+  color: #333333;
+}
+
+.form-group input:focus {
+  border-color: #4b83b1;
+  box-shadow: 0 0 6px rgba(75, 131, 177, 0.35);
+}
+
+.form-group input::placeholder {
+  color: #dddddd;
+}
+
+/* Required Field Messages */
+
+.error-message {
+  text-align: center;
+  color: #e53935;
+  font-size: 16px;
+  margin-top: 3px;
+}
+
+/* Login Button */
+
+.login-button {
+  width: 100%;
+  height: 52px;
+  background: #4c82ad;
+  color: white;
+  border: none;
+  border-radius: 2px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 24px;
+}
+
+.login-button:hover {
+  background: #376d99;
+}
+
+/* Account Recovery */
+
+.forgot-password {
+  display: block;
+  text-align: center;
+  margin-top: 40px;
+  color: #20b4d0;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+  .page-container {
+    padding: 20px 10px;
+  }
+
+  .login-card {
+    padding: 20px 16px;
+  }
+
+  .university-header {
+    gap: 10px;
+  }
+
+  .logo-container {
+    width: 90px;
+    min-width: 90px;
+  }
+
+  .university-logo {
+    width: 90px;
+    height: 90px;
+  }
+
+  .university-info h1 {
+    font-size: 12px;
+  }
+
+  .university-info p {
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  .login-instruction {
+    font-size: 14px;
+  }
+
+  .error-message {
+    font-size: 14px;
+  }
+}
